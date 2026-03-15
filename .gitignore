@@ -39,3 +39,8 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+.env.local
+
+# Dev files
+CLAUDE.md
+plan.md
